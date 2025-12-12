@@ -1,0 +1,393 @@
+
+    /* background-color: rgb(236 255 159 / var(--tw-bg-opacity, 1)); */
+/* 
+body{
+    background-color: aliceblue;
+}
+nav{
+    position: fixed;
+    border: 1px solid coral;
+    background: linear-gradient(135deg, rgba(255,255,255,0,1), rgba(255,255,255,0));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+} */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        p{
+            font-family: "Lilex", monospace;
+            text-transform: uppercase;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            color: #2c2c2c;
+            line-height: 1.6;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            /* position: fixed; */
+            /* border: 1px solid coral; */
+            background: linear-gradient(135deg, rgba(255,255,255,0,1), rgba(255,255,255,0));
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            /* border-radius: 20px; */
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            font-family: "Lilex", monospace;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            font-family: "Momo Signature", cursive;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #2c2c2c;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .nav-links a:hover{
+            color: #666;
+            background: #d4e5a9;
+        }
+
+        .nav-icons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 70vh;
+        }
+
+        .hero-left {
+            background: #d4e5a9;
+            padding: 80px 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero-left h1 {
+            font-size: 48px;
+            font-weight: 300;
+            margin-bottom: 20px;
+            font-family: "Momo Signature", cursive;
+            font-style: italic;
+        }
+
+        .hero-left h1 span {
+            font-weight: bold;
+        }
+
+        .hero-left p {
+            font-size: 14px;
+            margin-bottom: 30px;
+            max-width: 400px;
+        }
+
+        .cta-button {
+            background: #fff;
+            border: none;
+            padding: 15px 40px;
+            font-size: 14px;
+            font-family: "Lilex", monospace;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            width: fit-content;
+            border-radius: 25px;
+        }
+
+        .cta-button:hover{
+            background: #2c2c2c;
+            color: #d4e5a9;
+        }
+
+        .hero-right {
+            background: url('/assets/hero.webp');
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            position: relative;
+        }
+
+        .section {
+            padding: 80px 60px;
+            font-family: "Lilex", monospace;
+        }
+
+        .section-title {
+            font-family: "Momo Signature", cursive;
+            font-size: 36px;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        .section-subtitle {
+            font-family: "Lilex", monospace;
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 40px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .product-card {
+            background: #fafafa;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 250px;
+            background: #fff;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-image img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+
+        .product-name {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .product-desc {
+            font-size: 12px;
+            color: #666;
+        }
+
+        .split-section {
+            font-family: "Momo Signature", cursive;
+            display: grid;
+            background-color: #d4e5a9;
+            grid-template-columns: 1fr 1fr;
+            justify-items: center;
+        }
+
+        .split-left {
+            background: #d4e5a9;
+            padding: 80px 60px;
+        }
+
+        /* .split-right {
+            background: #f5e6dc;
+            padding: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        } */
+
+        .feature-text {
+            font-size: 42px;
+            font-weight: 300;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .feature-desc {
+            font-size: 14px;
+            color: #666;
+            max-width: 400px;
+        }
+
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 40px;
+            padding: 60px;
+            background: #fafafa;
+        }
+
+        .benefit-item {
+            text-align: center;
+        }
+
+        .benefit-icon {
+            width: 50px;
+            height: 50px;
+            margin: 0 auto 15px;
+            border: 2px solid #2c2c2c;
+            border-radius: 50%;
+        }
+
+        .benefit-title {
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .benefit-desc {
+            font-size: 12px;
+            color: #666;
+        }
+
+        .info{
+            display: flex;
+            height: 800px;
+            background-color: #d4e5a9;
+        }
+
+        .info img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .info-text{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .info-text-2{
+            background-color: #fafafa;
+        }
+
+        .info h1{
+            font-family: "Momo Signature", cursive;
+            padding:40px;
+            width: 80%;
+        }
+
+        .info p{
+            padding: 40px;
+            width: 80%;
+        }
+
+        .info-img{
+            display: flex;
+            flex-direction: column;
+            height: 57.75%;
+        }
+
+        .info-img img{
+            width: 100%;
+            height: 100%;
+            object-fit:none;
+        }
+
+        .newsletter {
+            padding: 80px 60px;
+            text-align: center;
+            background: #fff;
+        }
+
+        .newsletter h2 {
+            font-family: "Momo Signature", cursive;
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .newsletter-form input {
+            padding: 15px 30px;
+            border: 1px solid #ddd;
+            border-radius: 25px;
+            width: 300px;
+            font-family: "Lilex", monospace;
+            font-size: 14px;
+        }
+
+        .newsletter-form button {
+            background: #2c2c2c;
+            color: #fff;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-family: "Lilex", monospace;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+
+        .newsletter-form button:hover{
+             background: #2c2c2c;
+            color: #d4e5a9;
+        }
+
+        footer {
+            background: #fafafa;
+            padding: 40px 60px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .footer-col h4 {
+            font-family: "Lilex", monospace;
+            font-size: 14px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            font-family: "Lilex", monospace;
+            margin-bottom: 8px;
+            font-size: 13px;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .hero, .split-section {
+                grid-template-columns: 1fr;
+            }
+            
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .benefits {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }

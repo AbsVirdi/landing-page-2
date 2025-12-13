@@ -11,7 +11,7 @@ ScrollTrigger.create({
   trigger: ".section",
   start: "top 50%",
   end: "top 10%",
-  markers: true,
+  // markers: true,
 });
 
 // gsap.from(".logo", {
